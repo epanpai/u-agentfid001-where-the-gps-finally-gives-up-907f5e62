@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+competition.json
+quota.json
+RULES.txt
+transcripts*.tar.gz
